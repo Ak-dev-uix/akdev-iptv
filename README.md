@@ -73,7 +73,7 @@ To enhance IPTV streaming quality, modify VLC's input and codec settings:
 
 Like:  
 
-https://akdevuix.github.io/akdev-iptv/index.m3u
+https://akdevme.github.io/akdev-iptv/index.m3u
 
 ---
 
